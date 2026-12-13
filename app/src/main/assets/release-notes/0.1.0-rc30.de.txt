@@ -1,0 +1,5 @@
+Neu
+• Community auf Discord: Unter Optionen → „Discord beitreten“ stellst du Fragen, gibst Feedback und teilst Ideen. Fehler und Wünsche kannst du dort direkt in den Idle-RPG-Kanälen melden.
+
+Verbessert
+• Die Datenschutz-Kurzfassung in den Optionen erklärt jetzt, was beim Discord-Beitritt gilt: Die App übergibt dabei keine Daten.

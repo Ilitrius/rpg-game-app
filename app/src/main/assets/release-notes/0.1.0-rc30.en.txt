@@ -1,0 +1,5 @@
+New
+• Community on Discord: under Options → “Join Discord” you can ask questions, give feedback and share ideas. You can report bugs and wishes right there in the Idle RPG channels.
+
+Improved
+• The short privacy summary in Options now explains what applies when you join Discord: the app passes no data.

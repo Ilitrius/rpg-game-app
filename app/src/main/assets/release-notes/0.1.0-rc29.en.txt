@@ -1,5 +1,4 @@
 New
-• New: community server on Discord. Under Options → “Join Discord” you can ask questions, give feedback and share ideas.
 • New monster pictures: Slime, Giant Rat, Wild Boar, Grey Wolf, Forest Spider, Stone Golem, Snow Wolf, Ice Spirit, Frost Yeti and Swamp Hydra look completely different now.
 • Real surfaces: Crystal Golem, Ancient Treant, Cave Dragon, Giant Bat, Mire Toad, Mushroom Sprite and Cave Spider wear photo textures (rock, bark, scales, leather). The monsters of areas 6-100 now have scales, rock, skin and cloth, too.
 • New: achievements with Google Play Games. Sign in under Options → Game account; 10 achievements (kills, level, bosses, areas, gold) are then unlocked.

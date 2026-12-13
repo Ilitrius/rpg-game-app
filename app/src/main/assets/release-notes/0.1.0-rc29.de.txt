@@ -1,5 +1,4 @@
 Neu
-• Neu: Community-Server auf Discord. Unter Optionen → „Discord beitreten“ stellst du Fragen, gibst Feedback und teilst Ideen.
 • Neue Monsterbilder: Schleim, Riesenratte, Wildschwein, Grauwolf, Waldspinne, Steingolem, Schneewolf, Eisgeist, Frostyeti und Sumpfhydra sehen jetzt ganz anders aus.
 • Echte Oberflächen: Kristallgolem, Baumhüter, Höhlendrache, Riesenfledermaus, Moorkröte, Pilzling und Höhlenspinne tragen Fototexturen (Fels, Rinde, Schuppen, Leder). Auch die Monster der Gebiete 6–100 haben jetzt Schuppen, Fels, Haut und Stoff.
 • Neu: Erfolge mit Google Play Games. Du kannst dich unter Optionen → Spiel-Konto anmelden; 10 Erfolge (Kills, Level, Bosse, Gebiete, Gold) werden dann freigeschaltet.
