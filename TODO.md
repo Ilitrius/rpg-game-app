@@ -31,7 +31,7 @@ Quelle: bezahlter Testanbieter, Reports `rp_feedback_de.pdf` + `rp_production_de
 **Zusätzliche Empfehlungen des Reports (unverbindlich, Einordnung):**
 - [x] Feedback-Kanal (rc19): Optionen → Bewerten & teilen → „Problem melden“ (`AppLinks.reportProblem`, Mail-Entwurf an rene.puf@gmail.com mit Version/Android/Gerät, keine Berechtigung; auf Gerät prüfen).
 - [ ] Saisonale Events / regelmäßige Inhalts-Updates: Roadmap-Material (siehe Prestige, Buffs, Gold-Senken unten); noch nicht konzipiert.
-- [ ] Community (Discord/Forum): kein Code; erst nach Produktionsfreigabe sinnvoll, Link dann in Optionen.
+- [x] Community (Discord): "Discord beitreten" in Optionen → Bewerten & teilen (rc30, 2026-12-13, https://discord.gg/BeCMZsvv9V).
 - [ ] Visuelle Verbesserungen: laufend, Grafik-Regel aus `CLAUDE.md` gilt.
 
 - [x] **Tutorial anpassen und erweitern** (umgesetzt 2026-11-03 für rc21: 9 Schritte inkl. Ziele, Wiedergeburt, Ausrüstung, Shop/Elixiere, Auto-Boss/Endlos; auf Gerät prüfen) (Wunsch des Nutzers, 2026-11-03): `ui/tutorial` (6 Schritte) an den aktuellen Stand anpassen und um neue Systeme erweitern (z. B. Endlos-Stufen, Wiedergeburt/Seelen, Buffs/Elixiere, Verzaubern, Ziele/Tagesbelohnung, Auto-Boss, Schnellverkauf, "Beste ausrüsten", Problem melden); Texte DE+EN in `strings_tutorial.xml`, Hervorhebungen auf Gerät prüfen.

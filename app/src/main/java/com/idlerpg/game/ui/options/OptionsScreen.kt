@@ -24,6 +24,7 @@ import androidx.compose.material.icons.automirrored.outlined.VolumeOff
 import androidx.compose.material.icons.automirrored.outlined.VolumeUp
 import androidx.compose.material.icons.outlined.Email
 import androidx.compose.material.icons.outlined.Favorite
+import androidx.compose.material.icons.outlined.Forum
 import androidx.compose.material.icons.outlined.ContentCopy
 import androidx.compose.material.icons.outlined.ContentPaste
 import androidx.compose.material.icons.outlined.ErrorOutline
@@ -226,6 +227,7 @@ fun OptionsScreen() {
                 onRate = { if (!AppLinks.openRating(context)) notify(context.getString(R.string.options_rate_unavailable)) },
                 onShare = { if (!AppLinks.share(context)) notify(context.getString(R.string.options_share_unavailable)) },
                 onFeedback = { if (!AppLinks.reportProblem(context)) notify(context.getString(R.string.options_feedback_unavailable)) },
+                onDiscord = { if (!AppLinks.openDiscord(context)) notify(context.getString(R.string.options_discord_unavailable)) },
             )
             DonateCard(
                 onDonate = {
@@ -319,7 +321,7 @@ private fun HelpCard(onReplayTutorial: () -> Unit) {
 }
 
 @Composable
-private fun RateShareCard(onRate: () -> Unit, onShare: () -> Unit, onFeedback: () -> Unit) {
+private fun RateShareCard(onRate: () -> Unit, onShare: () -> Unit, onFeedback: () -> Unit, onDiscord: () -> Unit) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
@@ -334,6 +336,7 @@ private fun RateShareCard(onRate: () -> Unit, onShare: () -> Unit, onFeedback: (
             ActionButton(Icons.Outlined.StarOutline, stringResource(R.string.options_rate_button), primary = false, onClick = onRate)
             ActionButton(Icons.Outlined.Share, stringResource(R.string.options_share_button), primary = false, onClick = onShare)
             ActionButton(Icons.Outlined.Email, stringResource(R.string.options_feedback_button), primary = false, onClick = onFeedback)
+            ActionButton(Icons.Outlined.Forum, stringResource(R.string.options_discord_button), primary = false, onClick = onDiscord)
         }
     }
 }
