@@ -68,6 +68,7 @@ HIGHLIGHTS
 • Spielstand-Export und -Import
 
 Das Spiel enthält keine Käufe. Wenn es dir gefällt, kannst du in den Optionen freiwillig spenden. Das schaltet nichts im Spiel frei.
+Fragen, Ideen oder Feedback? Komm auf unseren Discord: https://discord.gg/mxK9psn4W
 
 Starte jetzt, und dein Held macht sich auf den Weg.
 ```
@@ -134,6 +135,7 @@ HIGHLIGHTS
 • Save export and import
 
 The game has no purchases. If you enjoy it, you can make a voluntary donation in the options. It unlocks nothing in the game.
+Questions, ideas or feedback? Join our Discord: https://discord.gg/mxK9psn4W
 
 Start now, and your hero sets out on their journey.
 ```
