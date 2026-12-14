@@ -12,6 +12,7 @@ object AppLinks {
     const val STORE_URL = "https://play.google.com/store/apps/details?id=$PACKAGE"
     const val FEEDBACK_EMAIL = "rene.puf@gmail.com"
     const val MARKET_URL = "market://details?id=$PACKAGE"
+    const val DISCORD_URL = "https://discord.gg/BeCMZsvv9V"
 
     /** Oeffnet die Store-Seite (Play-Store-App, sonst Browser). Liefert false, wenn nichts gefunden wurde. */
     fun openRating(context: Context): Boolean {
@@ -24,6 +25,16 @@ object AppLinks {
             }
         }
         return false
+    }
+
+    /** Oeffnet die Discord-Einladung (Discord-App oder Browser). Die App sendet dabei nichts. Liefert false ohne passende App. */
+    fun openDiscord(context: Context): Boolean = try {
+        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(DISCORD_URL)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        true
+    } catch (_: ActivityNotFoundException) {
+        false
+    } catch (_: SecurityException) {
+        false
     }
 
     /** Teilen-Dialog mit Text und Store-Link. Liefert false, wenn keine App zum Teilen existiert. */
