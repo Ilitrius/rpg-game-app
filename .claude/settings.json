@@ -1,0 +1,3 @@
+{
+  "permissions": { "deny": ["Edit(**/keystore.properties)", "Edit(**/*.jks)", "Edit(**/*.keystore)", "Edit(**/.dev.vars)", "Edit(**/google-services.json)"] }
+}
